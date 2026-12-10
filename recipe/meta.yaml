@@ -3,7 +3,7 @@
 
 package:
   name: r-mirai
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1129900452ecb5f7249accbbb96b8ed2e2ba2275012bd5f37334eca4589b02cd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
